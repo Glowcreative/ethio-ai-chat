@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ኢትዮጵያ AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <div class="auth-overlay" id="authOverlay">
+    <div class="auth-box">
+        <div id="loginForm">
+            <h2><i class="fa fa-sign-in-alt"></i> ይግቡ</h2>
+            <p>በመለያዎ ይግቡ</p>
+            <input type="email" id="loginEmail" placeholder="ኢሜይል...">
+            <input type="password" id="loginPassword" placeholder="የይለፍ ቃል (Password)...">
+            <button id="loginBtn">ግባ</button>
+            <p class="switch-form">አዲስ አካውንት መፍጠር ይፈልጋሉ? <span id="toSignup">ይመዝገቡ</span></p>
+        </div>
+
+        <div id="signupForm" class="hidden-form">
+            <h2><i class="fa fa-user-plus"></i> ይመዝገቡ</h2>
+            <p>አዲስ መለያ ይፍጠሩ</p>
+            <input type="text" id="signupName" placeholder="ሙሉ ስም...">
+            <input type="email" id="signupEmail" placeholder="ኢሜይል...">
+            <input type="tel" id="signupPhone" placeholder="ስልክ ቁጥር...">
+            <input type="password" id="signupPassword" placeholder="የይለፍ ቃል (Password)...">
+            <button id="signupBtn">ተመዝገብ</button>
+            <p class="switch-form">አካውንት አለዎት? <span id="toLogin">ይግቡ</span></p>
+        </div>
+    </div>
+</div>
+
+<div class="confirm-overlay" id="logoutConfirmOverlay">
+    <div class="confirm-box">
+        <h3><i class="fa fa-exclamation-triangle"></i> እርግጠኛ ነዎት?</h3>
+        <p>ከመለያዎ መውጣት ይፈልጋሉ?</p>
+        <div class="confirm-buttons">
+            <button id="confirmYesBtn" class="danger-btn">አዎ፣ ውጣ</button>
+            <button id="confirmNoBtn" class="cancel-btn">አይ፣ ተመለስ</button>
+        </div>
+    </div>
+</div>
+
+<div class="custom-alert-overlay" id="customAlertOverlay">
+    <div class="custom-alert-box">
+        <i class="fa fa-info-circle alert-icon"></i>
+        <p id="alertMessage">መልዕክት እዚህ ይጻፋል...</p>
+        <button id="alertOkBtn">እሺ</button>
+    </div>
+</div>
+
+    
+    <div class="app-container">
+        <div class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="user-profile">
+                    <i class="fa fa-user"></i> <span id="displayUsername">ተጠቃሚ</span>
+                </div>
+                <button id="newChatBtnSidebar"><i class="fa fa-plus"></i> አዲስ ውይይት</button>
+            </div>
+            <div class="history-list" id="historyList"></div>
+            <div class="sidebar-footer">
+                <button id="logoutBtn"><i class="fa fa-sign-out-alt"></i> ውጣ</button>
+            </div>
+        </div>
+        
+        <div class="main-chat">
+            <div class="header">
+                <button id="menuBtn"><i class="fa fa-bars"></i></button>
+                <h2>🇪🇹 የኢትዮጵያ AI</h2>
+                <button id="newChatBtnTop"><i class="fa fa-plus"></i></button>
+            </div>
+            <div class="chat-box" id="chatBox">
+              <p class="ai-msg" id="welcomeAiMsg">ሰላም! እኔ ስለ ኢትዮጵያ ብቻ የማውቅ የAI ረዳት ነኝ። ምን ማወቅ ይፈልጋሉ?</p>
+            </div>
+            <div class="input-area">
+                <input type="text" id="userInput" placeholder="ጥያቄዎን እዚህ ይጻፉ...">
+                <button id="voiceBtn"><i class="fa fa-microphone"></i></button>
+                <button id="sendBtn"><i class="fa fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
